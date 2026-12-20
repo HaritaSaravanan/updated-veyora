@@ -147,7 +147,7 @@ function updateCart() {
   totalAmount = 0;
 
   if (cart.length === 0) {
-    cartList.innerHTML = `<li class="empty-msg">Unga cart ippo empty-aa irukku...</li>`;
+    cartList.innerHTML = `<li class="empty-msg">your cart is empty now.....</li>`;
   } else {
     cart.forEach((item, index) => {
       totalAmount += item.price;
